@@ -1,0 +1,6 @@
+{
+  "name": "Northquill",
+  "description": "AI-assisted candidate review tool for recruiters in Ontario, Canada. Prototype using fictional data only.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
